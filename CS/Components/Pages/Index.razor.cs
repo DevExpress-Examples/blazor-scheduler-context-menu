@@ -18,16 +18,16 @@ public partial class Index {
     private SchedulerViewType ActiveViewType = SchedulerViewType.Month;
     private const string OpenDayInDayViewText = "Open this day in Day View";
     private static readonly IReadOnlyDictionary<string, string> MenuIcons = new Dictionary<string, string> {
-        ["Edit"] = Icon.EditPen,
-        ["GoToToday"] = Icon.CalendarGoToToday,
-        ["SwitchToDayView"] = Icon.CalendarExportDay,
-        ["SwitchToWeekView"] = Icon.CalendarExportWeek,
-        ["SwitchToWorkWeekView"] = Icon.CalendarExportWeek,
-        ["SwitchToMonthView"] = Icon.CalendarExportMonth,
-        ["SwitchToTimelineView"] = Icon.CalendarViewGantt,
-        ["HideResource"] = Icon.VisibilityEyeOff,
-        ["ShowAllResources"] = Icon.VisibilityEye,
-        ["ToggleWorkTime"] = Icon.ClockWorkTime
+        ["Edit"] = Icons.EditPen,
+        ["GoToToday"] = Icons.CalendarGoToToday,
+        ["SwitchToDayView"] = Icons.CalendarExportDay,
+        ["SwitchToWeekView"] = Icons.CalendarExportWeek,
+        ["SwitchToWorkWeekView"] = Icons.CalendarExportWeek,
+        ["SwitchToMonthView"] = Icons.CalendarExportMonth,
+        ["SwitchToTimelineView"] = Icons.CalendarViewGantt,
+        ["HideResource"] = Icons.VisibilityEyeOff,
+        ["ShowAllResources"] = Icons.VisibilityEye,
+        ["ToggleWorkTime"] = Icons.ClockWorkTime
     };
 
     private static string GetMenuIcon(string actionName) => MenuIcons[actionName];
